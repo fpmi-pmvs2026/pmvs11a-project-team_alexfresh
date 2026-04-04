@@ -23,7 +23,9 @@ email: ""
 description: >-
   Учебный проект мобильного приложения погоды на Android: документация, требования,
   архитектура и материалы команды pmvs11a-project-team_alexfresh.
-baseurl: "" # the subpath of your site, e.g. /blog
+# GitHub Pages project site is served under /<repo-name>.
+# Update if the repository name changes.
+baseurl: "/pmvs11a-project-team_alexfresh" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 lang: ru
 
